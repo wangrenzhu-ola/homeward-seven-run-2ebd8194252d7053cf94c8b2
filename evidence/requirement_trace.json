@@ -1,0 +1,13 @@
+{
+  "schema_version": "appfactory.rough-app-requirement-trace.v1",
+  "requirements": [
+    {"id":"AC-01","status":"implemented","source_refs":["App/Views/PacketCaptureView.swift","App/Views/ReviewView.swift","App/Views/ItemEditorView.swift"],"test":"testCompleteFixtureHasSevenSourceLinkedCategoriesAndNoPrematureTasks"},
+    {"id":"AC-02","status":"implemented","source_refs":["Sources/HomewardSevenCore/PlanRules.swift","App/Views/ItemEditorView.swift"],"test":"testConflictPreservesBothStatementsAndCannotSchedule"},
+    {"id":"AC-03","status":"implemented","source_refs":["App/Services/TextRecognizer.swift","App/Views/PacketCaptureView.swift"],"test":"testUnreadableMissingDateCannotBecomeTask"},
+    {"id":"AC-04","status":"implemented","source_refs":["App/Views/ItemEditorView.swift","App/Services/ReminderScheduler.swift"],"test":"testEditedConfirmedAppointmentUsesCorrectedTime"},
+    {"id":"AC-05","status":"implemented","source_refs":["App/Services/LocalInstructionParser.swift","App/Services/KimiExtractionClient.swift"],"test":"testCloudDeclineLeavesManualPlanEligibleForBoard"},
+    {"id":"AC-06","status":"implemented","source_refs":["Sources/HomewardSevenCore/PlanRepository.swift","App/AppStore.swift"],"test":"testPersistenceRestoresOwnersEditsCompletionAndQuestions"},
+    {"id":"AC-07","status":"implemented","source_refs":["Sources/HomewardSevenCore/RedactedExport.swift","App/Views/ShareHandoffView.swift"],"test":"testSelectiveExportExcludesUnselectedMedicineAndPageData"},
+    {"id":"AC-08","status":"implemented","source_refs":["Sources/HomewardSevenCore/PlanRepository.swift","App/Views/MoreView.swift"],"test":"testDeleteRemovesPlanAndPacketDirectory"}
+  ]
+}

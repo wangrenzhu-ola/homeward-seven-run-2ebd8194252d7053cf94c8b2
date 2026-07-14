@@ -1,0 +1,11 @@
+{
+  "schema_version": "appfactory.rough-app-self-check.v1",
+  "implementation_mode": "agent_native_build_loop",
+  "generator_template_substitution_allowed": false,
+  "app_implementation_language": "Swift 5",
+  "minimum_deployment_target": "iOS 14.0",
+  "project_shell_helper": "XcodeGen materializes project metadata from project.yml only",
+  "product_source_authorship": "Direct model-authored SwiftUI, service, model, and test source edits",
+  "acceptance_profile": "source_verification_only",
+  "simulator_runtime_claimed": false
+}

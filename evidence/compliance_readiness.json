@@ -1,0 +1,25 @@
+{
+  "schema_version": "appfactory.ios-compliance-readiness.v1",
+  "status": "source_ready",
+  "permission_scope": {
+    "camera": {
+      "feature_trigger": "Packet > Photograph a page",
+      "usage_string_ref": "App/Info.plist#NSCameraUsageDescription",
+      "visible_copy_ref": "App/Views/MoreView.swift#PrivacyView"
+    },
+    "notifications": {
+      "feature_trigger": "Confirmed dated item > Optional local reminder",
+      "usage_string_ref": "App/Info.plist#NSUserNotificationsUsageDescription",
+      "visible_copy_ref": "App/Views/MoreView.swift#PrivacyView"
+    }
+  },
+  "tracking": false,
+  "analytics": false,
+  "privacy_manifest_ref": "App/Resources/PrivacyInfo.xcprivacy",
+  "cloud_boundary_ref": "README.md#privacy-and-ai-configuration",
+  "release_review_required": [
+    "Configured Kimi provider region and retention terms",
+    "Real-device permissions and protected-file behavior",
+    "Final App Store icon artwork"
+  ]
+}

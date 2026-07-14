@@ -1,0 +1,10 @@
+{
+  "schema_version": "appfactory.ios-package-manifest.v1",
+  "product_name": "Homeward Seven",
+  "platform": "iOS",
+  "minimum_os": "14.0",
+  "swift_language_version": "5",
+  "privacy_manifest": "App/Resources/PrivacyInfo.xcprivacy",
+  "persistence": "protected local JSON plus packet image files",
+  "cloud_mode": "explicit per-packet consent; manual/on-device fallback always available"
+}

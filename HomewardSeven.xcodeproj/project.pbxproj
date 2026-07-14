@@ -1,0 +1,428 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0478FC09AEEFCBC8C46F844B /* PlanRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C372CD2AADB7EF6156AAC7F /* PlanRepository.swift */; };
+		11108E524F1B974D30906C78 /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FAAA800CA4F0BCDC7F5F05F /* ReminderScheduler.swift */; };
+		152E0B28FB7978CF5007B078 /* ItemEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E2E0589373D1EF4FE2ACF1D /* ItemEditorView.swift */; };
+		1DDD800658181FC90011C287 /* BoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC85FA2064A751A73AADC47 /* BoardView.swift */; };
+		262A9F9FFA2E61BFF2F4E600 /* TextRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF19E0C83D931FDB874FBB82 /* TextRecognizer.swift */; };
+		36ABBDFB48CE188CADA235E4 /* PacketImporters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87D3A9A29386D967EE19CFB9 /* PacketImporters.swift */; };
+		46EE77B19A73431E3869183B /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABD1DBB51049634B97D63B37 /* AppStore.swift */; };
+		4777CBD30FD24B9B94A686DF /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B40F16BB5DF010AE783623CB /* MoreView.swift */; };
+		4EC1C016193AC6D9418E6899 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A24556FD6D8A654C1F3B248E /* PrivacyInfo.xcprivacy */; };
+		4EDD8A3B72ACF8341DFF807B /* LocalInstructionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B966B913F5071969AF78A0A /* LocalInstructionParser.swift */; };
+		51FEE831CEF686421ECB01B9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E86CF5966025EF5B0C0ED3 /* Theme.swift */; };
+		71A3AB440274EA0B08E94C31 /* ShareHandoffView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69CC5F7BE3995251B603F7B1 /* ShareHandoffView.swift */; };
+		82408886795BF1C759064361 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA712774C564BE6B0D6299FB /* WelcomeView.swift */; };
+		974E00AF7527AEB424C52398 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00650D6429157D0AA5D612D5 /* Assets.xcassets */; };
+		AE7489661D85445F064EE9EF /* PlanRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B98786356394FE21515F3 /* PlanRules.swift */; };
+		BCFB44E8AC039059C9CC7BE6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4617926A3E0D678C9C0F3F1 /* ContentView.swift */; };
+		BE8D5B18C7644FAB9B87F38E /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EB8F0C0B72BF53FC5E55D90 /* RootTabView.swift */; };
+		BF776D1B4A4E8ECF5CBCA3C8 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0107D295B25EAA88D9BB92E9 /* ReviewView.swift */; };
+		C46A91CA612F8751BABB0A82 /* FixtureFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24B7B46DE6C6EEBB93B15AFF /* FixtureFactory.swift */; };
+		C4B6DBDE062B38266B6247CE /* HomewardSevenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19E19036FDDECDFEAC48E072 /* HomewardSevenApp.swift */; };
+		D8232A3D10B59B8A67CA2BB6 /* RedactedExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77D5175CDA3E575EBA109BE0 /* RedactedExport.swift */; };
+		DAA3AB87DA4583A605822DCF /* PacketCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1478328F08377F85E0E4B023 /* PacketCaptureView.swift */; };
+		DC2638008DB1C860040D666E /* KimiExtractionClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2672F35E72FD292FAEC4685 /* KimiExtractionClient.swift */; };
+		E3EC6F9D6F49981300813EF8 /* PlanModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8476231A808437B77A4CD251 /* PlanModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00650D6429157D0AA5D612D5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0107D295B25EAA88D9BB92E9 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		0C372CD2AADB7EF6156AAC7F /* PlanRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanRepository.swift; sourceTree = "<group>"; };
+		0F5B98786356394FE21515F3 /* PlanRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanRules.swift; sourceTree = "<group>"; };
+		1478328F08377F85E0E4B023 /* PacketCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketCaptureView.swift; sourceTree = "<group>"; };
+		19E19036FDDECDFEAC48E072 /* HomewardSevenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomewardSevenApp.swift; sourceTree = "<group>"; };
+		24B7B46DE6C6EEBB93B15AFF /* FixtureFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureFactory.swift; sourceTree = "<group>"; };
+		4EB8F0C0B72BF53FC5E55D90 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		5E2E0589373D1EF4FE2ACF1D /* ItemEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemEditorView.swift; sourceTree = "<group>"; };
+		69CC5F7BE3995251B603F7B1 /* ShareHandoffView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareHandoffView.swift; sourceTree = "<group>"; };
+		77D5175CDA3E575EBA109BE0 /* RedactedExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedactedExport.swift; sourceTree = "<group>"; };
+		8476231A808437B77A4CD251 /* PlanModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanModels.swift; sourceTree = "<group>"; };
+		84E86CF5966025EF5B0C0ED3 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		87D3A9A29386D967EE19CFB9 /* PacketImporters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketImporters.swift; sourceTree = "<group>"; };
+		8B966B913F5071969AF78A0A /* LocalInstructionParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalInstructionParser.swift; sourceTree = "<group>"; };
+		8FAAA800CA4F0BCDC7F5F05F /* ReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderScheduler.swift; sourceTree = "<group>"; };
+		A24556FD6D8A654C1F3B248E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		ABD1DBB51049634B97D63B37 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		B40F16BB5DF010AE783623CB /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
+		DA712774C564BE6B0D6299FB /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		DC385E6494393C2869A36F83 /* HomewardSeven.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HomewardSeven.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E2672F35E72FD292FAEC4685 /* KimiExtractionClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiExtractionClient.swift; sourceTree = "<group>"; };
+		EAC85FA2064A751A73AADC47 /* BoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardView.swift; sourceTree = "<group>"; };
+		EF19E0C83D931FDB874FBB82 /* TextRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextRecognizer.swift; sourceTree = "<group>"; };
+		F4617926A3E0D678C9C0F3F1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2AE522A075E40F3C193FA189 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EAC85FA2064A751A73AADC47 /* BoardView.swift */,
+				F4617926A3E0D678C9C0F3F1 /* ContentView.swift */,
+				5E2E0589373D1EF4FE2ACF1D /* ItemEditorView.swift */,
+				B40F16BB5DF010AE783623CB /* MoreView.swift */,
+				1478328F08377F85E0E4B023 /* PacketCaptureView.swift */,
+				0107D295B25EAA88D9BB92E9 /* ReviewView.swift */,
+				4EB8F0C0B72BF53FC5E55D90 /* RootTabView.swift */,
+				69CC5F7BE3995251B603F7B1 /* ShareHandoffView.swift */,
+				DA712774C564BE6B0D6299FB /* WelcomeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2B9704D3DC36744496592715 /* HomewardSevenCore */ = {
+			isa = PBXGroup;
+			children = (
+				24B7B46DE6C6EEBB93B15AFF /* FixtureFactory.swift */,
+				8476231A808437B77A4CD251 /* PlanModels.swift */,
+				0C372CD2AADB7EF6156AAC7F /* PlanRepository.swift */,
+				0F5B98786356394FE21515F3 /* PlanRules.swift */,
+				77D5175CDA3E575EBA109BE0 /* RedactedExport.swift */,
+			);
+			name = HomewardSevenCore;
+			path = Sources/HomewardSevenCore;
+			sourceTree = "<group>";
+		};
+		49C6129C4ADAE49C63417891 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC385E6494393C2869A36F83 /* HomewardSeven.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8BF4B25B99ED57DC4BEC5396 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				ABD1DBB51049634B97D63B37 /* AppStore.swift */,
+				19E19036FDDECDFEAC48E072 /* HomewardSevenApp.swift */,
+				84E86CF5966025EF5B0C0ED3 /* Theme.swift */,
+				99BBE34113ECF8BF3DB685B5 /* Resources */,
+				E8262D581C81DFD2604801C2 /* Services */,
+				2AE522A075E40F3C193FA189 /* Views */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		99BBE34113ECF8BF3DB685B5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				00650D6429157D0AA5D612D5 /* Assets.xcassets */,
+				A24556FD6D8A654C1F3B248E /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A08DCD4BBDF43DBB23BC702F = {
+			isa = PBXGroup;
+			children = (
+				8BF4B25B99ED57DC4BEC5396 /* App */,
+				2B9704D3DC36744496592715 /* HomewardSevenCore */,
+				49C6129C4ADAE49C63417891 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E8262D581C81DFD2604801C2 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E2672F35E72FD292FAEC4685 /* KimiExtractionClient.swift */,
+				8B966B913F5071969AF78A0A /* LocalInstructionParser.swift */,
+				87D3A9A29386D967EE19CFB9 /* PacketImporters.swift */,
+				8FAAA800CA4F0BCDC7F5F05F /* ReminderScheduler.swift */,
+				EF19E0C83D931FDB874FBB82 /* TextRecognizer.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		63F4139A3535E9488BD76F0B /* HomewardSeven */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F8139A801556C8DDA0BE1462 /* Build configuration list for PBXNativeTarget "HomewardSeven" */;
+			buildPhases = (
+				EAE010884FC9E97685BD2C2F /* Sources */,
+				3629F9D33AE9ED01EB907F9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HomewardSeven;
+			packageProductDependencies = (
+			);
+			productName = HomewardSeven;
+			productReference = DC385E6494393C2869A36F83 /* HomewardSeven.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0869C7BCF8BA9C7C1153DFBD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = A844B6FAF5AA143C205015EF /* Build configuration list for PBXProject "HomewardSeven" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A08DCD4BBDF43DBB23BC702F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 49C6129C4ADAE49C63417891 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				63F4139A3535E9488BD76F0B /* HomewardSeven */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3629F9D33AE9ED01EB907F9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				974E00AF7527AEB424C52398 /* Assets.xcassets in Resources */,
+				4EC1C016193AC6D9418E6899 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EAE010884FC9E97685BD2C2F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EE77B19A73431E3869183B /* AppStore.swift in Sources */,
+				1DDD800658181FC90011C287 /* BoardView.swift in Sources */,
+				BCFB44E8AC039059C9CC7BE6 /* ContentView.swift in Sources */,
+				C46A91CA612F8751BABB0A82 /* FixtureFactory.swift in Sources */,
+				C4B6DBDE062B38266B6247CE /* HomewardSevenApp.swift in Sources */,
+				152E0B28FB7978CF5007B078 /* ItemEditorView.swift in Sources */,
+				DC2638008DB1C860040D666E /* KimiExtractionClient.swift in Sources */,
+				4EDD8A3B72ACF8341DFF807B /* LocalInstructionParser.swift in Sources */,
+				4777CBD30FD24B9B94A686DF /* MoreView.swift in Sources */,
+				DAA3AB87DA4583A605822DCF /* PacketCaptureView.swift in Sources */,
+				36ABBDFB48CE188CADA235E4 /* PacketImporters.swift in Sources */,
+				E3EC6F9D6F49981300813EF8 /* PlanModels.swift in Sources */,
+				0478FC09AEEFCBC8C46F844B /* PlanRepository.swift in Sources */,
+				AE7489661D85445F064EE9EF /* PlanRules.swift in Sources */,
+				D8232A3D10B59B8A67CA2BB6 /* RedactedExport.swift in Sources */,
+				11108E524F1B974D30906C78 /* ReminderScheduler.swift in Sources */,
+				BF776D1B4A4E8ECF5CBCA3C8 /* ReviewView.swift in Sources */,
+				BE8D5B18C7644FAB9B87F38E /* RootTabView.swift in Sources */,
+				71A3AB440274EA0B08E94C31 /* ShareHandoffView.swift in Sources */,
+				262A9F9FFA2E61BFF2F4E600 /* TextRecognizer.swift in Sources */,
+				51FEE831CEF686421ECB01B9 /* Theme.swift in Sources */,
+				82408886795BF1C759064361 /* WelcomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7980703A529FDC75E4009352 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.homewardseven.app;
+				PRODUCT_NAME = "Homeward Seven";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		90A81B8DB7EFAF1D6DBD6EB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AE47DA01FC6584C298A58580 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.homewardseven.app;
+				PRODUCT_NAME = "Homeward Seven";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D2478290ECF2EFF8DC0C93E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A844B6FAF5AA143C205015EF /* Build configuration list for PBXProject "HomewardSeven" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2478290ECF2EFF8DC0C93E8 /* Debug */,
+				90A81B8DB7EFAF1D6DBD6EB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F8139A801556C8DDA0BE1462 /* Build configuration list for PBXNativeTarget "HomewardSeven" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE47DA01FC6584C298A58580 /* Debug */,
+				7980703A529FDC75E4009352 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0869C7BCF8BA9C7C1153DFBD /* Project object */;
+}
