@@ -13,6 +13,10 @@ struct ItemEditorView: View {
     let onSave: (PlanItem) -> Void
     let onDelete: (() -> Void)?
 
+    private var requiresClarification: Bool {
+        draft.reviewState == .conflict
+    }
+
     init(item: PlanItem, pages: [PacketPage], isNew: Bool, imageProvider: @escaping (PacketPage) -> UIImage?, onSave: @escaping (PlanItem) -> Void, onDelete: (() -> Void)?) {
         _draft = State(initialValue: item)
         _hasDueDate = State(initialValue: item.dueDate != nil)
@@ -96,10 +100,16 @@ struct ItemEditorView: View {
         Section(header: Text("Who and when")) {
             TextField("Owner name", text: $draft.owner)
             Toggle("This instruction has a date or time", isOn: $hasDueDate)
+                .disabled(requiresClarification)
             if hasDueDate {
                 DatePicker("When", selection: Binding(get: { draft.dueDate ?? Date() }, set: { draft.dueDate = $0 }), displayedComponents: [.date, .hourAndMinute])
                 Toggle("Optional local reminder", isOn: $draft.notificationEnabled)
-                    .disabled(draft.reviewState != .confirmed)
+                    .disabled(draft.reviewState != .confirmed || requiresClarification)
+            }
+            if requiresClarification {
+                Text("A conflict cannot receive a date or reminder. Edit the item from the source statements or move it to Questions.")
+                    .font(.footnote)
+                    .foregroundColor(Theme.secondaryInk)
             }
         }
     }
@@ -129,6 +139,7 @@ struct ItemEditorView: View {
     }
 
     private func save() {
+        if requiresClarification { hasDueDate = false }
         if !hasDueDate { draft.dueDate = nil; draft.notificationEnabled = false }
         if let pageID = sourcePageID, draft.sources.isEmpty, let page = pages.first(where: { $0.id == pageID }) {
             draft.sources = [SourceStatement(pageID: page.id, pageNumber: page.order, snippet: page.recognizedText.isEmpty ? "Manual entry linked to page \(page.order)" : page.recognizedText)]

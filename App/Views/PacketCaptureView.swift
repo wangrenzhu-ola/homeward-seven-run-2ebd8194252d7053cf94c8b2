@@ -64,6 +64,10 @@ struct PacketCaptureView: View {
                     .font(.footnote).foregroundColor(Theme.secondaryInk)
                 Button(action: store.analyzeWithKimi) { Label("Create Kimi-assisted draft", systemImage: "sparkles") }
                     .disabled(store.isWorking || store.plan?.pages.isEmpty == true)
+            } else {
+                Label("Cloud analysis was not performed. On-device text, manual entry, source-page linking, confirmation, and the seven-day board remain available.", systemImage: "iphone.and.arrow.forward")
+                    .font(.footnote)
+                    .foregroundColor(Theme.secondaryInk)
             }
         }
     }

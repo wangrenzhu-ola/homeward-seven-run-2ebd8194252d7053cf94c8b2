@@ -3,7 +3,7 @@ import SwiftUI
 struct ShareHandoffView: View {
     @ObservedObject var store: AppStore
     @State private var selectedIDs: Set<UUID> = []
-    @State private var showingShare = false
+    @State private var exportFile: ExportFile?
 
     var body: some View {
         List {
@@ -25,13 +25,13 @@ struct ShareHandoffView: View {
                 Text(exportText).font(.system(.footnote, design: .monospaced))
             }
             Section {
-                Button(action: { showingShare = true }) { Label("Share selected handoff", systemImage: "square.and.arrow.up") }
+                Button(action: prepareExport) { Label("Share selected handoff file", systemImage: "square.and.arrow.up") }
                     .disabled(selectedIDs.isEmpty)
             }
         }
         .listStyle(InsetGroupedListStyle())
         .navigationTitle("Redacted handoff")
-        .sheet(isPresented: $showingShare) { ActivityView(items: [exportText]) }
+        .sheet(item: $exportFile) { file in ActivityView(items: [file.url]) }
     }
 
     private var exportText: String {
@@ -42,4 +42,21 @@ struct ShareHandoffView: View {
     private func toggle(_ id: UUID) {
         if selectedIDs.contains(id) { selectedIDs.remove(id) } else { selectedIDs.insert(id) }
     }
+
+    private func prepareExport() {
+        guard let plan = store.plan else { return }
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent("HomewardSeven-Handoff", isDirectory: true)
+        let url = directory.appendingPathComponent("selected-handoff.txt")
+        do {
+            try RedactedExport.writeTextFile(plan: plan, selectedIDs: selectedIDs, to: url)
+            exportFile = ExportFile(url: url)
+        } catch {
+            store.message = "The redacted handoff file could not be created. Try again."
+        }
+    }
+}
+
+private struct ExportFile: Identifiable {
+    let url: URL
+    var id: URL { url }
 }

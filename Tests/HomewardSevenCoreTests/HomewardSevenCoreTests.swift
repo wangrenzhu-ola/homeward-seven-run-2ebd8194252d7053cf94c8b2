@@ -6,7 +6,8 @@ final class HomewardSevenCoreTests: XCTestCase {
         let plan = FixtureFactory.threePagePlan()
 
         XCTAssertEqual(plan.items.count, 7)
-        XCTAssertEqual(plan.items.map(\.category), [.medicines, .medicines, .appointments, .pendingResults, .warningSigns, .contacts, .homeCare])
+        XCTAssertEqual(plan.items.map(\.category), [.medicines, .medicines, .appointments, .pendingResults, .warningSigns, .contacts, .contacts])
+        XCTAssertEqual(plan.items.map { $0.sources.first?.pageNumber }, [1, 1, 2, 2, 3, 3, 3])
         XCTAssertTrue(plan.items.allSatisfy { !$0.sources.isEmpty })
         XCTAssertTrue(plan.items.allSatisfy { !PlanRules.canCreateTask(from: $0) })
     }
@@ -17,7 +18,9 @@ final class HomewardSevenCoreTests: XCTestCase {
 
         XCTAssertEqual(conflict.reviewState, .conflict)
         XCTAssertEqual(conflict.sources.count, 2)
+        XCTAssertEqual(conflict.sources.map(\.snippet), ["Take SampleMed 10 mg each morning.", "Take SampleMed 20 mg each morning."])
         XCTAssertFalse(PlanRules.canCreateTask(from: conflict))
+        XCTAssertFalse(PlanRules.canCreateNotification(from: conflict))
         XCTAssertFalse(conflict.detail.lowercased().contains("recommended"))
     }
 
@@ -68,7 +71,9 @@ final class HomewardSevenCoreTests: XCTestCase {
 
     func testSelectiveExportExcludesUnselectedMedicineAndPageData() {
         var plan = FixtureFactory.threePagePlan()
-        let appointment = plan.items.first { $0.category == .appointments }!
+        let appointmentIndex = plan.items.firstIndex { $0.category == .appointments }!
+        plan.items[appointmentIndex].reviewState = .confirmed
+        let appointment = plan.items[appointmentIndex]
         let question = PlanItem(category: .questions, title: "Ask when results arrive", detail: "Open question", reviewState: .conflict)
         plan.items.append(question)
 
@@ -78,6 +83,26 @@ final class HomewardSevenCoreTests: XCTestCase {
         XCTAssertTrue(export.contains("OPEN QUESTION"))
         XCTAssertFalse(export.contains("Medicine"))
         XCTAssertFalse(export.contains("page-1.jpg"))
+    }
+
+    func testSelectiveExportWritesOnlySelectedItemsToProtectedTextFile() throws {
+        var plan = FixtureFactory.threePagePlan()
+        let appointmentIndex = plan.items.firstIndex { $0.category == .appointments }!
+        plan.items[appointmentIndex].reviewState = .confirmed
+        let appointment = plan.items[appointmentIndex]
+        let question = PlanItem(category: .questions, title: "Ask when results arrive", detail: "Open question", reviewState: .conflict)
+        plan.items.append(question)
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        let fileURL = root.appendingPathComponent("selected-handoff.txt")
+
+        try RedactedExport.writeTextFile(plan: plan, selectedIDs: [appointment.id, question.id], to: fileURL)
+        let export = try String(contentsOf: fileURL, encoding: .utf8)
+
+        XCTAssertTrue(export.contains("[CONFIRMED] Appointments: Follow-up visit"))
+        XCTAssertTrue(export.contains("[OPEN QUESTION] Questions: Ask when results arrive"))
+        XCTAssertFalse(export.contains("Take medicine A"))
+        XCTAssertFalse(export.contains("page-1.jpg"))
+        try? FileManager.default.removeItem(at: root)
     }
 
     func testDeleteRemovesPlanAndPacketDirectory() throws {

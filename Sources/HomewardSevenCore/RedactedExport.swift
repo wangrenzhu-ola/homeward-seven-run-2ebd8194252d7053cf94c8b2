@@ -14,4 +14,10 @@ public enum RedactedExport {
         lines.append("This handoff does not replace the discharge packet or care team instructions.")
         return lines.joined(separator: "\n")
     }
+
+    public static func writeTextFile(plan: ReturnHomePlan, selectedIDs: Set<UUID>, to fileURL: URL) throws {
+        let data = Data(text(plan: plan, selectedIDs: selectedIDs).utf8)
+        try FileManager.default.createDirectory(at: fileURL.deletingLastPathComponent(), withIntermediateDirectories: true)
+        try data.write(to: fileURL, options: [.atomic, .completeFileProtection])
+    }
 }
